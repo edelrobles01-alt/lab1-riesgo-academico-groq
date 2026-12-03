@@ -49,7 +49,7 @@ with st.sidebar:
         submit = st.form_submit_button("Evaluar estudiante", type="primary", use_container_width=True)
     st.caption("Primero evalúa el caso; después puedes solicitar la tutoría")
     if setting("GROQ_API_KEY"):
-        st.success("Tutoría de Groq configurada", icon="✓")
+        st.success("Tutoría de Groq configurada", icon="✅")
     else:
         st.info("Configura GROQ_API_KEY en Secrets para activar la tutoría")
 
