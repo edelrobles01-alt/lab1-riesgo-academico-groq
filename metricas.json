@@ -1,0 +1,95 @@
+{
+  "filas_validas": 20,
+  "filas_eliminadas": 0,
+  "entrenamiento": 16,
+  "prueba": 4,
+  "random_state": 42,
+  "n_estimators": 100,
+  "accuracy": 0.75,
+  "matriz_confusion": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "orden_clases": [
+    "Bajo (0)",
+    "Alto (1)"
+  ],
+  "reporte": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "1": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "accuracy": 0.75,
+    "macro avg": {
+      "precision": 0.75,
+      "recall": 0.8333333333333333,
+      "f1-score": 0.7333333333333334,
+      "support": 4.0
+    },
+    "weighted avg": {
+      "precision": 0.875,
+      "recall": 0.75,
+      "f1-score": 0.7666666666666667,
+      "support": 4.0
+    }
+  },
+  "importancia_variables": {
+    "asistencia": 0.36,
+    "promedio": 0.36,
+    "horas_estudio": 0.28
+  },
+  "rangos_entrenamiento": {
+    "asistencia": [
+      50.0,
+      95.0
+    ],
+    "promedio": [
+      5.2,
+      9.8
+    ],
+    "horas_estudio": [
+      2.0,
+      18.0
+    ]
+  },
+  "casos_prueba": [
+    {
+      "indice_csv": 0,
+      "esperado": 0,
+      "predicho": 0
+    },
+    {
+      "indice_csv": 17,
+      "esperado": 0,
+      "predicho": 0
+    },
+    {
+      "indice_csv": 15,
+      "esperado": 0,
+      "predicho": 1
+    },
+    {
+      "indice_csv": 1,
+      "esperado": 1,
+      "predicho": 1
+    }
+  ],
+  "python": "3.13.2",
+  "scikit_learn": "1.9.1",
+  "csv_sha256": "1b083d3b1d8f97f5497bc082bbeb5a00d13edea8b8647cc5ba4c44583b74ee28",
+  "alcance": "Demostración educativa con 20 registros del enunciado; 4 casos de prueba no validan su uso con alumnos reales"
+}

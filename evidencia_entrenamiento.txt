@@ -1,0 +1,7 @@
+Registros válidos: 20 | Eliminados: 0
+Entrenamiento: 16 | Prueba: 4
+RandomForestClassifier: 100 árboles | random_state=42
+Exactitud de prueba: 75.0%
+Matriz (filas=reales, columnas=predichas, orden=bajo/alto): [[2, 1], [0, 1]]
+Modelo guardado: modelo_riesgo.pkl
+Demostración educativa con 20 registros del enunciado; 4 casos de prueba no validan su uso con alumnos reales
