@@ -2,6 +2,9 @@
 
 Proyecto de Edel Robles para ISOF CLASS, docente Dra. Aiblis Susej Herrera Palafox.
 
+**Aplicación publicada:** https://lab1-riesgo-academico-edel.streamlit.app/  
+**Repositorio:** https://github.com/edelrobles01-alt/lab1-riesgo-academico-groq
+
 Incluye los 20 registros exactos de la práctica, entrenamiento Random Forest, modelo exportado, app Streamlit, integración con Groq, métricas y cuestionario respondido.
 
 ## Ejecutar en VS Code
